@@ -1,0 +1,285 @@
+# ZeaCRM Landing Page - Requirements
+
+## System Requirements
+
+### Node.js
+- Version: 18.0.0 or higher
+- Recommended: 20.x LTS
+- Download: https://nodejs.org/
+
+### Package Manager
+- npm (comes with Node.js)
+- Alternative: pnpm or yarn
+
+### Operating System
+- Windows 10/11
+- macOS 10.15+
+- Linux (Ubuntu 18.04+, CentOS 7+)
+
+## Core Dependencies
+
+### Framework & Runtime
+next==14.2.16
+react==18.3.1
+react-dom==18.3.1
+typescript==5.5.3
+
+### 3D Graphics & Animation
+@react-three/fiber==8.15.19
+@react-three/drei==9.88.13
+three==0.158.0
+@types/three==latest
+framer-motion==latest
+
+### Styling & UI
+tailwindcss==4.1.9
+@tailwindcss/postcss==4.1.9
+autoprefixer==10.4.20
+@radix-ui/react-accordion==latest
+@radix-ui/react-alert-dialog==latest
+@radix-ui/react-aspect-ratio==latest
+@radix-ui/react-avatar==latest
+@radix-ui/react-checkbox==latest
+@radix-ui/react-collapsible==latest
+@radix-ui/react-context-menu==latest
+@radix-ui/react-dialog==latest
+@radix-ui/react-dropdown-menu==latest
+@radix-ui/react-hover-card==latest
+@radix-ui/react-label==latest
+@radix-ui/react-menubar==latest
+@radix-ui/react-navigation-menu==latest
+@radix-ui/react-popover==latest
+@radix-ui/react-progress==latest
+@radix-ui/react-radio-group==latest
+@radix-ui/react-scroll-area==latest
+@radix-ui/react-select==latest
+@radix-ui/react-separator==latest
+@radix-ui/react-slider==latest
+@radix-ui/react-slot==latest
+@radix-ui/react-switch==latest
+@radix-ui/react-tabs==latest
+@radix-ui/react-toast==latest
+@radix-ui/react-toggle==latest
+@radix-ui/react-toggle-group==latest
+@radix-ui/react-tooltip==latest
+
+### Icons & Utilities
+lucide-react==0.454.0
+class-variance-authority==0.7.1
+clsx==2.1.1
+tailwind-merge==2.5.5
+tailwindcss-animate==1.0.7
+
+### Forms & Validation
+@hookform/resolvers==3.10.0
+react-hook-form==latest
+zod==3.25.67
+
+### Date & Time
+date-fns==4.1.0
+
+### Charts & Data Visualization
+recharts==latest
+
+### Mobile & Cross-Platform
+expo==latest
+expo-asset==latest
+expo-file-system==latest
+expo-gl==latest
+react-native==latest
+
+### Development Dependencies
+@types/node==22
+@types/react==18
+@types/react-dom==18
+@types/three==latest
+postcss==8.5
+tw-animate-css==1.3.3
+
+### Additional Utilities
+cmdk==latest
+embla-carousel-react==latest
+geist==latest
+input-otp==latest
+react-day-picker==latest
+react-resizable-panels==latest
+sonner==latest
+vaul==latest
+@vercel/analytics==latest
+
+## Installation Commands
+
+### Initial Setup
+```bash
+# Install all dependencies with legacy peer deps
+npm install --legacy-peer-deps
+
+# Alternative with pnpm
+pnpm install --legacy-peer-deps
+
+# Alternative with yarn
+yarn install
+```
+
+### Development
+```bash
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm run start
+
+# Run linting
+npm run lint
+```
+
+## Environment Setup
+
+### Required Environment Variables
+```env
+NEXT_PUBLIC_SITE_URL=http://localhost:3000
+```
+
+### Optional Environment Variables
+```env
+NEXT_PUBLIC_ANALYTICS_ID=your_analytics_id
+NEXT_PUBLIC_VERCEL_URL=your_vercel_url
+```
+
+## Browser Requirements
+
+### Minimum Supported Versions
+- Chrome: 90+
+- Firefox: 88+
+- Safari: 14+
+- Edge: 90+
+
+### Recommended Browsers
+- Chrome: Latest
+- Firefox: Latest
+- Safari: Latest
+- Edge: Latest
+
+## Hardware Requirements
+
+### Minimum
+- RAM: 4GB
+- Storage: 2GB free space
+- CPU: Dual-core 2.0GHz
+
+### Recommended
+- RAM: 8GB+
+- Storage: 5GB+ free space
+- CPU: Quad-core 2.5GHz+
+- GPU: Dedicated graphics card (for 3D rendering)
+
+## Development Tools
+
+### Recommended IDE
+- Visual Studio Code
+- WebStorm
+- Sublime Text
+
+### VS Code Extensions
+- ES7+ React/Redux/React-Native snippets
+- Tailwind CSS IntelliSense
+- TypeScript Importer
+- Auto Rename Tag
+- Bracket Pair Colorizer
+- GitLens
+
+### Browser Extensions
+- React Developer Tools
+- Redux DevTools
+- Tailwind CSS IntelliSense
+
+## Performance Considerations
+
+### 3D Graphics Optimization
+- Use React.memo for 3D components
+- Implement proper cleanup in useEffect
+- Optimize Three.js geometries
+- Use appropriate LOD (Level of Detail)
+
+### Image Optimization
+- Use Next.js Image component
+- Implement lazy loading
+- Optimize image formats (WebP, AVIF)
+- Use appropriate image sizes
+
+### Bundle Optimization
+- Code splitting with dynamic imports
+- Tree shaking for unused code
+- Bundle analysis with @next/bundle-analyzer
+
+## Security Considerations
+
+### Dependencies
+- Regular security audits: `npm audit`
+- Keep dependencies updated
+- Use exact versions for critical packages
+
+### Content Security Policy
+- Implement CSP headers
+- Sanitize user inputs
+- Use HTTPS in production
+
+## Deployment Requirements
+
+### Vercel (Recommended)
+- Node.js 18+ runtime
+- Build command: `npm run build`
+- Output directory: `.next`
+
+### Docker
+- Node.js 18+ base image
+- Multi-stage build
+- Optimized for production
+
+### Static Export
+- Configure for static export
+- Handle dynamic routes
+- Optimize for CDN delivery
+
+## Monitoring & Analytics
+
+### Performance Monitoring
+- Web Vitals tracking
+- Bundle size monitoring
+- 3D performance metrics
+
+### Error Tracking
+- Sentry integration
+- Error boundaries
+- Logging and debugging
+
+## Testing Requirements
+
+### Unit Testing
+- Jest configuration
+- React Testing Library
+- Component testing
+
+### E2E Testing
+- Playwright or Cypress
+- Cross-browser testing
+- Performance testing
+
+## Maintenance
+
+### Regular Updates
+- Node.js LTS updates
+- Dependency updates
+- Security patches
+
+### Performance Monitoring
+- Bundle size tracking
+- Runtime performance
+- User experience metrics
+
+---
+
+**Note:** This project uses React 18 with Next.js 14. Some 3D libraries may require legacy peer dependencies to resolve version conflicts. Use `--legacy-peer-deps` flag during installation.
